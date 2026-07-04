@@ -1,0 +1,37 @@
+{
+  "content_tracker_schema": {
+    "fields": [
+      {"name": "short_id", "type": "text", "description": "Unique identifier (e.g., short_001)"},
+      {"name": "title", "type": "text", "description": "Working title"},
+      {"name": "topic", "type": "text", "description": "Core topic/focus"},
+      {"name": "tier", "type": "single_select", "options": ["T1", "T2", "T3"]},
+      {"name": "hook_type", "type": "single_select", "options": ["hidden_detail", "controversy", "listicle", "comparison", "direct_question", "news_reaction"]},
+      {"name": "thumbnail_type", "type": "single_select", "options": ["split_screen", "zoom_detail", "face_text", "text_only", "composite"]},
+      {"name": "status", "type": "single_select", "options": ["idea", "scripting", "editing", "review", "scheduled", "published", "analyzed"]},
+      {"name": "platforms", "type": "multi_select", "options": ["youtube_shorts", "tiktok", "instagram_reels", "facebook_reels"]},
+      {"name": "scheduled_date", "type": "date"},
+      {"name": "publish_date", "type": "date"},
+      {"name": "views_youtube", "type": "number"},
+      {"name": "views_tiktok", "type": "number"},
+      {"name": "views_instagram", "type": "number"},
+      {"name": "views_facebook", "type": "number"},
+      {"name": "retention_avg_pct", "type": "number"},
+      {"name": "notes", "type": "text"}
+    ]
+  },
+  "sample_entries": [
+    {
+      "short_id": "short_001",
+      "title": "RDR2 Easter Egg in GTA 6 Trailer 2",
+      "topic": "Red Dead Redemption 2 cigarette cards on GTA 6 money",
+      "tier": "T1",
+      "hook_type": "hidden_detail",
+      "thumbnail_type": "split_screen",
+      "status": "published",
+      "platforms": ["youtube_shorts", "tiktok", "instagram_reels", "facebook_reels"],
+      "scheduled_date": "2026-07-04",
+      "publish_date": "2026-07-04",
+      "notes": "Highest viral potential. RDR2 x GTA crossover."
+    }
+  ]
+}
